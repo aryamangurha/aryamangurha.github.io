@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aryaman Gurha: equity research, risk and financial modelling projects</title>
+<meta name="description" content="Aryaman Gurha, management student at IIM Jammu. Analytical projects in equity research, quantitative risk, financial modelling and econometrics.">
+<meta property="og:title" content="Aryaman Gurha: equity research, risk and financial modelling projects">
+<meta property="og:description" content="Management student at IIM Jammu building analytical projects in equity research, quantitative risk, financial modelling and econometrics.">
+<meta property="og:image" content="https://aryamangurha.github.io/social.png">
+<meta property="og:url" content="https://aryamangurha.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><rect width='6' height='30' fill='%2300545e'/><rect x='6' width='6' height='30' fill='%23ffb8cb'/><rect x='12' width='6' height='30' fill='%23ffc21a'/><rect x='18' width='6' height='30' fill='%23cbe7bf'/><rect x='24' width='6' height='30' fill='%2392d3f5'/></svg>">
+<link rel="stylesheet" href="kit.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to the projects</a>
+<header class="wrap">
+  <h1>Aryaman Gurha</h1>
+  <div>
+    <p>Management student at IIM Jammu building analytical projects in equity research, quantitative risk, financial modelling and econometrics.</p>
+    <p class="links"><a href="https://github.com/aryamangurha">GitHub</a> <a data-linkedin href="https://www.linkedin.com/in/aryamangurha/" hidden>LinkedIn</a></p>
+  </div>
+</header>
+
+<nav class="wall" aria-label="Projects">
+  <a href="https://aryamangurha.github.io/india-ems-equity-screen/" style="--c:#00545e;--k:#f6f3e2"><b class="l l1" aria-hidden="true"><svg viewBox="-16 -16 92 132"><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M60 0H14L0 14V86L14 100H46L60 86V54H34" stroke="#003f47" stroke-width="25" transform="translate(2.5 3.5)"/><path d="M60 0H14L0 14V86L14 100H46L60 86V54H34" stroke="#f0b13a" stroke-width="19"/><path d="M60 0H14L0 14V86L14 100H46L60 86V54H34" stroke="#00545e" stroke-width="8"/><path d="M60 0H14L0 14V86L14 100H46L60 86V54H34" stroke="#f0b13a" stroke-width="2.6"/></g></svg></b><span><strong>Indian EMS Equity Screen</strong>Equity research</span><img src="posters/india-ems-equity-screen.svg" alt=""></a>
+  <a href="https://aryamangurha.github.io/portfolio-var-es/" style="--c:#ffb8cb;--k:#1a1250"><b class="l l2" aria-hidden="true">U</b><span><strong>Portfolio VaR and Expected Shortfall Backtesting</strong>Quantitative risk</span><img src="posters/portfolio-var-es.svg" alt=""></a>
+  <a href="https://aryamangurha.github.io/solar-dcf/" style="--c:#ffc21a;--k:#4b0d1f"><b class="l l3" aria-hidden="true">R</b><span><strong>Rooftop Solar Project Finance DCF Model</strong>Financial modelling</span><img src="posters/solar-dcf.svg" alt=""></a>
+  <a href="https://aryamangurha.github.io/capital-allocation-optimiser/" style="--c:#cbe7bf;--k:#113a2b"><b class="l l4" aria-hidden="true">H</b><span><strong>Capital Budgeting and Allocation Optimisation</strong>Corporate finance</span><img src="posters/capital-allocation-optimiser.svg" alt=""></a>
+  <a href="https://aryamangurha.github.io/energy-baseline-regression/" style="--c:#92d3f5;--k:#0d2747"><b class="l l5" aria-hidden="true">A</b><span><strong>Energy Baseline Regression and Savings Measurement</strong>Econometrics</span><img src="posters/energy-baseline-regression.svg" alt=""></a>
+</nav>
+
+<main class="wrap">
+  <h2 id="projects">Selected Projects</h2>
+  <ul class="projects">
+    <li style="--c:#00545e">
+      <div>
+        <h3>Indian EMS Equity Screen</h3>
+        <p>Screens the 15 largest companies in a defined universe of 17 listed Indian electronics manufacturing services (EMS) companies. Rebuilds enterprise value and financial ratios from company accounts, scores five dimensions and applies five pass/fail filters.</p>
+        <p class="links"><a href="https://aryamangurha.github.io/india-ems-equity-screen/">Project demonstration</a> <a href="https://github.com/aryamangurha/india-ems-equity-screen">Source code</a></p>
+      </div>
+      <dl>
+        <dt>Data</dt><dd>Historical fundamentals and prices from Yahoo Finance, snapshot of 24 December 2026</dd>
+        <dt>Methods</dt><dd>Financial statement analysis, percentile scoring, 10,000 random-weight simulations to test ranking sensitivity</dd>
+        <dt>Tools</dt><dd>Python, pandas, NumPy, yfinance, Excel, openpyxl, JavaScript</dd>
+        <dt>Results</dt><dd>Aggregate three-year operating cash flow was <b>42.6% of EBITDA</b>, or 22.9% excluding Dixon. <b>Two of the 15</b> companies pass all five filters.</dd>
+      </dl>
+    </li>
+    <li style="--c:#ffb8cb">
+      <div>
+        <h3>Portfolio VaR and Expected Shortfall Backtesting</h3>
+        <p>Compares five one-day market risk models on an equal-weighted portfolio of eight large Indian equities. Value at Risk (VaR) is a loss threshold at a given confidence level. Expected Shortfall (ES) is the average loss beyond it.</p>
+        <p class="links"><a href="https://aryamangurha.github.io/portfolio-var-es/">Project demonstration</a> <a href="https://github.com/aryamangurha/portfolio-var-es">Source code</a></p>
+      </div>
+      <dl>
+        <dt>Data</dt><dd>2,470 daily returns from Yahoo Finance, 27 December 2016 to 24 December 2026</dd>
+        <dt>Methods</dt><dd>Historical simulation, normal, Student-t, EWMA and filtered historical simulation, with Kupiec, Christoffersen and ES backtests</dd>
+        <dt>Tools</dt><dd>Python, pandas, NumPy, SciPy, yfinance, Streamlit, Plotly, JavaScript</dd>
+        <dt>Results</dt><dd>At 99% confidence the normal model had <b>30 exceptions against 17.2 expected</b> in 1,720 forecasts. Filtered historical simulation passed the three selected tests at both 97.5% and 99%.</dd>
+      </dl>
+    </li>
+    <li style="--c:#ffc21a">
+      <div>
+        <h3>Rooftop Solar Project Finance DCF Model</h3>
+        <p>Values a hypothetical 100 kW rooftop solar installation over 25 years. Covers project, after-tax and equity cash flows, loan repayment, depreciation, debt service coverage and break-even analysis.</p>
+        <p class="links"><a href="https://aryamangurha.github.io/solar-dcf/">Project demonstration</a> <a href="https://github.com/aryamangurha/solar-dcf">Source code</a></p>
+      </div>
+      <dl>
+        <dt>Data</dt><dd>Illustrative assumptions, not a real project</dd>
+        <dt>Methods</dt><dd>Discounted cash flow, project finance, sensitivity analysis, Monte Carlo simulation with 20,000 runs</dd>
+        <dt>Tools</dt><dd>Python, NumPy, Excel, openpyxl, JavaScript</dd>
+        <dt>Results</dt><dd>Base-case <b>NPV of ₹68.9 lakh</b> on a capital cost of ₹45 lakh, with a <b>project IRR of 26.8%</b> and simple payback of 3.8 years. Equity IRR is 53.3% with 70% debt.</dd>
+      </dl>
+    </li>
+    <li style="--c:#cbe7bf">
+      <div>
+        <h3>Capital Budgeting and Allocation Optimisation</h3>
+        <p>Allocates a ₹10 crore budget across four projects in ₹50 lakh increments, with returns that decline as each project receives more capital. Four methods solve the same problem so the result can be cross-checked.</p>
+        <p class="links"><a href="https://aryamangurha.github.io/capital-allocation-optimiser/">Project demonstration</a> <a href="https://github.com/aryamangurha/capital-allocation-optimiser">Source code</a></p>
+      </div>
+      <dl>
+        <dt>Data</dt><dd>Hypothetical budget, projects and cash flows</dd>
+        <dt>Methods</dt><dd>Exhaustive enumeration, greedy optimisation, dynamic programming, integer programming, scenario and risk analysis</dd>
+        <dt>Tools</dt><dd>Python, NumPy, SciPy, Excel, openpyxl, JavaScript</dd>
+        <dt>Results</dt><dd>The constrained optimum has an <b>NPV of ₹593.7 lakh</b> and an IRR of 18.8%. Minimum allocations and the full-spend rule lower NPV by <b>₹15.1 lakh</b> against the unconstrained allocation.</dd>
+      </dl>
+    </li>
+    <li style="--c:#92d3f5">
+      <div>
+        <h3>Energy Baseline Regression and Savings Measurement</h3>
+        <p>Estimates the expected electricity consumption of a hypothetical airport from passenger volume and cooling degree-days, then tests how reliably the model can measure energy savings.</p>
+        <p class="links"><a href="https://aryamangurha.github.io/energy-baseline-regression/">Project demonstration</a> <a href="https://github.com/aryamangurha/energy-baseline-regression">Source code</a></p>
+      </div>
+      <dl>
+        <dt>Data</dt><dd>36 months of synthetic data generated from known coefficients</dd>
+        <dt>Methods</dt><dd>Log-linear OLS, Newey-West standard errors, AR(1) feasible GLS, walk-forward validation, Monte Carlo coverage tests</dd>
+        <dt>Tools</dt><dd>Python, pandas, NumPy, SciPy, statsmodels, JavaScript</dd>
+        <dt>Results</dt><dd>Training <b>R² of 98.2%</b> and a six-month holdout CV-RMSE of 3.84%. In 2,000 simulations, nominal 95% intervals contained the true coefficient <b>83.2% of the time with OLS</b> and 89.8% with AR(1).</dd>
+      </dl>
+    </li>
+  </ul>
+
+  <section class="skills" aria-labelledby="skills">
+    <h2 id="skills">Technical skills</h2>
+    <dl>
+      <div><dt>Financial analysis</dt><dd>Financial statement analysis, equity screening, valuation, DCF modelling, capital budgeting</dd></div>
+      <div><dt>Quantitative methods</dt><dd>VaR, Expected Shortfall, backtesting, regression, time-series diagnostics, Monte Carlo simulation, sensitivity analysis, discrete optimisation</dd></div>
+      <div><dt>Tools</dt><dd>Python, NumPy, pandas, SciPy, statsmodels, yfinance, Excel, openpyxl, Streamlit, JavaScript, HTML and CSS</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="wrap"><p>Student projects for learning. Not investment advice.</p></footer>
+<script>
+  // LinkedIn stays hidden until an address has been filled in
+  const l = document.querySelector("[data-linkedin]"); l.hidden = !l.getAttribute("href").startsWith("http");
+  // when the folder is opened on a computer, demonstrations open from the neighbouring folders
+  if (location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname))
+    for (const a of document.querySelectorAll('a[href*=".github.io/"]')) a.href = `../${new URL(a.href).pathname.split("/")[1]}/docs/index.html`;
+</script>
+</body>
+</html>
